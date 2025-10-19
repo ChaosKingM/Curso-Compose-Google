@@ -7,6 +7,10 @@ This repository contains projects from the course **Android Studio with Jetpack 
 1. **Project1_DiceRoller**  
    Basic app that rolls a dice.
 
+2. **Project2_Lemonade**  
+   Basic app that makes lemonades.
+
+
 > All projects are learning exercises.    
 
 ---
